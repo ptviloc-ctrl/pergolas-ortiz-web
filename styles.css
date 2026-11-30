@@ -262,7 +262,8 @@ dialog::backdrop{background:rgba(11,11,11,.78)}
 .pie-web__base{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.85rem}
 
 /* ---------- Botones flotantes ---------- */
-.flotantes{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+/* bottom subido 60px para dejar libre el cartel "Powered by Netlify" (plan gratuito) */
+.flotantes{position:fixed;right:18px;bottom:calc(78px + env(safe-area-inset-bottom, 0px));z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
 .flotante{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.35);text-decoration:none;transition:transform .2s}
 .flotante:hover{transform:scale(1.07);color:#fff}
 .flotante svg{width:30px;height:30px}
