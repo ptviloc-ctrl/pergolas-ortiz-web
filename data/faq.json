@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "pregunta_es": "¿Cuánto se tarda en fabricar y montar una pérgola?",
+      "respuesta_es": "Depende del tamaño, del tipo de cubierta y de la carga de trabajo del momento. Te indicamos el plazo de fabricación y la fecha de montaje por escrito en el presupuesto. Una vez la madera está preparada, el montaje de una pérgola de tamaño habitual suele completarse en pocos días.",
+      "pregunta_en": "How long does it take to build and install a pergola?",
+      "respuesta_en": "It depends on size, roofing type and our workload at the time. We state the manufacturing time and installation date in writing in your quote. Once the timber is ready, installing a standard-size pergola usually takes just a few days."
+    },
+    {
+      "pregunta_es": "¿Qué mantenimiento necesita la madera con el sol y el salitre de Alicante?",
+      "respuesta_es": "La madera de exterior se protege con lasures de poro abierto que dejan respirar la madera y la defienden de los rayos UV y la humedad marina. En la costa recomendamos revisar el acabado cada año y aplicar una mano de lasur cada 2–3 años, o antes en las zonas más expuestas al sol. Te explicamos cómo hacerlo o podemos encargarnos nosotros.",
+      "pregunta_en": "What maintenance does the wood need with Alicante's sun and sea air?",
+      "respuesta_en": "Outdoor timber is protected with open-pore wood stains that let the wood breathe and shield it from UV rays and sea humidity. On the coast we recommend checking the finish every year and applying a coat of stain every 2–3 years, or sooner in the sunniest spots. We'll show you how, or we can take care of it for you."
+    },
+    {
+      "pregunta_es": "¿Instaláis pérgolas en áticos y terrazas de edificios?",
+      "respuesta_es": "Sí. En áticos diseñamos estructuras ligeras y bien ancladas, teniendo en cuenta el viento, la impermeabilización de la terraza y las normas de la comunidad de propietarios. Antes de presupuestar revisamos el espacio y el tipo de anclaje más adecuado.",
+      "pregunta_en": "Do you install pergolas on penthouses and rooftop terraces?",
+      "respuesta_en": "Yes. On penthouses we design lightweight, securely anchored structures, taking into account wind, terrace waterproofing and the rules of the owners' association. Before quoting we check the space and the most suitable anchoring."
+    },
+    {
+      "pregunta_es": "¿Qué garantía tienen vuestros trabajos?",
+      "respuesta_es": "Todos nuestros trabajos incluyen garantía. Trabajamos con madera y materiales de distribuidores oficiales y en el presupuesto te detallamos por escrito las condiciones de garantía de la estructura, la cubierta y los acabados.",
+      "pregunta_en": "What warranty do your projects have?",
+      "respuesta_en": "All our work comes with a warranty. We use timber and materials from official distributors, and your quote sets out in writing the warranty terms for the structure, roofing and finishes."
+    },
+    {
+      "pregunta_es": "¿El presupuesto es gratuito? ¿Cómo lo pido?",
+      "respuesta_es": "Sí, el presupuesto es gratuito y sin compromiso. Puedes pedirlo por WhatsApp, por teléfono o con la calculadora de esta página indicando medidas aproximadas, tipo de cubierta y localidad. Si hace falta, vamos a tomar medidas a tu vivienda.",
+      "pregunta_en": "Is the quote free? How do I request one?",
+      "respuesta_en": "Yes, quotes are free and with no obligation. Request one via WhatsApp, by phone or with the calculator on this page, giving approximate dimensions, roofing type and town. If needed, we'll visit your home to take measurements."
+    },
+    {
+      "pregunta_es": "¿Trabajáis en toda la provincia de Alicante?",
+      "respuesta_es": "Sí. Trabajamos en toda la provincia: Alicante y su área metropolitana, Elche, la Vega Baja, la Marina Baixa, la Marina Alta y las comarcas del interior y del Vinalopó.",
+      "pregunta_en": "Do you work throughout the province of Alicante?",
+      "respuesta_en": "Yes. We cover the whole province: Alicante and its metropolitan area, Elche, Vega Baja, Marina Baixa, Marina Alta and the inland and Vinalopó districts."
+    },
+    {
+      "pregunta_es": "¿Hace falta licencia o permiso para instalar una pérgola?",
+      "respuesta_es": "Depende del ayuntamiento y del tipo de estructura: en muchos casos basta con una comunicación previa o declaración responsable, y en otros se necesita licencia. Te orientamos según tu municipio y, si es necesario, te facilitamos la documentación técnica de la estructura.",
+      "pregunta_en": "Do I need a permit to install a pergola?",
+      "respuesta_en": "It depends on the town council and the type of structure: in many cases a prior notice or responsible declaration is enough, while in others a permit is required. We'll advise you based on your municipality and provide the structure's technical documentation if needed."
+    }
+  ]
+}

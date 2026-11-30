@@ -1,0 +1,133 @@
+# =========================================================
+#  Decap CMS · Pérgolas Ortiz (www.pergolasortiz.es)
+#  Panel: https://www.pergolasortiz.es/admin/
+# =========================================================
+
+# ---------- OPCIÓN A: Netlify (Identity + Git Gateway) — la más sencilla ----------
+# El cliente entra con su email y contraseña, sin cuenta de GitHub.
+backend:
+  name: git-gateway
+  branch: main
+
+# ---------- OPCIÓN B: Cloudflare Pages + GitHub ----------
+# Comenta el bloque de arriba y descomenta este. Necesita un pequeño Worker
+# de autenticación (ver README, apartado "Opción B").
+# backend:
+#   name: github
+#   repo: TU-USUARIO/pergolasortiz      # usuario/repositorio de GitHub
+#   branch: main
+#   base_url: https://pergolas-cms-auth.TU-CUENTA.workers.dev
+
+# Para probar el panel en tu ordenador con "npx decap-server" (ver README)
+local_backend: true
+
+locale: es
+site_url: https://www.pergolasortiz.es
+display_url: https://www.pergolasortiz.es
+logo_url: https://www.pergolasortiz.es/images-seo/00-logos/logo-pergolas-ortiz.png
+
+# Las fotos nuevas que se suban desde el panel se guardan aquí.
+# Súbelas ya optimizadas (1200 px de ancho, JPG) y con nombre SEO, por ejemplo:
+#   pergola-madera-altea-34.jpg
+media_folder: images-seo/04-galeria
+public_folder: images-seo/04-galeria
+
+collections:
+  - name: contenido
+    label: Contenido de la web
+    editor:
+      preview: false
+    files:
+
+      # ---------------- GALERÍA ----------------
+      - name: galeria
+        label: Galería de trabajos
+        file: data/galeria.json
+        fields:
+          - name: items
+            label: Fotos de la galería
+            label_singular: foto
+            widget: list
+            summary: "{{fields.titulo_es}} · {{fields.categoria}}"
+            fields:
+              - { name: imagen, label: Foto, widget: image, choose_url: false,
+                  hint: "JPG optimizado (unos 1200 px de ancho) con nombre en minúsculas, sin tildes ni espacios." }
+              - name: categoria
+                label: Categoría (filtro de la galería)
+                widget: select
+                default: pergolas
+                options:
+                  - { label: "Pérgolas", value: pergolas }
+                  - { label: "Porches", value: porches }
+                  - { label: "Cubiertas y Tejados", value: cubiertas }
+                  - { label: "Jardín y Casetas", value: jardin }
+              - { name: titulo_es, label: Título (español), widget: string,
+                  hint: "Ej.: Pérgola de madera con teja árabe" }
+              - { name: titulo_en, label: Título (inglés), widget: string,
+                  hint: "Ej.: Wooden pergola with Spanish tile roof" }
+              - name: localidad
+                label: Localidad del trabajo (SEO)
+                widget: string
+                required: false
+                hint: "Ej.: Altea, Torrevieja, Jávea… Se añade al texto alternativo de la foto. Déjalo vacío si no quieres mostrarla."
+
+      # ---------------- FAQ ----------------
+      - name: faq
+        label: Preguntas frecuentes
+        file: data/faq.json
+        fields:
+          - name: items
+            label: Preguntas
+            label_singular: pregunta
+            widget: list
+            summary: "{{fields.pregunta_es}}"
+            fields:
+              - { name: pregunta_es, label: Pregunta (español), widget: string }
+              - { name: respuesta_es, label: Respuesta (español), widget: text }
+              - { name: pregunta_en, label: Pregunta (inglés), widget: string }
+              - { name: respuesta_en, label: Respuesta (inglés), widget: text }
+
+      # ---------------- TEXTOS ----------------
+      - name: textos
+        label: Textos principales
+        file: data/textos.json
+        fields:
+          - name: es
+            label: Español
+            widget: object
+            collapsed: false
+            fields:
+              - { name: hero_kicker, label: "Portada · antetítulo", widget: string }
+              - { name: hero_lead, label: "Portada · texto bajo el título", widget: text }
+              - { name: serv_intro, label: "Servicios · introducción", widget: text }
+              - { name: cal_intro, label: "Calidad y proceso · introducción", widget: text }
+              - { name: gal_intro, label: "Galería · introducción", widget: text }
+              - { name: faq_intro, label: "Preguntas frecuentes · introducción", widget: text }
+              - { name: contacto_intro, label: "Área de servicio · introducción", widget: text }
+          - name: en
+            label: Inglés (English)
+            widget: object
+            collapsed: true
+            fields:
+              - { name: hero_kicker, label: "Portada · antetítulo", widget: string }
+              - { name: hero_lead, label: "Portada · texto bajo el título", widget: text }
+              - { name: serv_intro, label: "Servicios · introducción", widget: text }
+              - { name: cal_intro, label: "Calidad y proceso · introducción", widget: text }
+              - { name: gal_intro, label: "Galería · introducción", widget: text }
+              - { name: faq_intro, label: "Preguntas frecuentes · introducción", widget: text }
+              - { name: contacto_intro, label: "Área de servicio · introducción", widget: text }
+
+      # ---------------- CONTACTO ----------------
+      - name: contacto
+        label: Datos de contacto
+        file: data/contacto.json
+        fields:
+          - { name: telefono_principal, label: Teléfono principal (visible), widget: string, hint: "Formato: +34 691 09 22 18" }
+          - { name: whatsapp, label: Número de WhatsApp, widget: string, hint: "Solo números con prefijo, sin + ni espacios: 34691092218" }
+          - { name: telefono_secundario, label: Teléfono secundario, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: direccion, label: Dirección, widget: string }
+          - { name: codigo_postal, label: Código postal, widget: string }
+          - { name: ciudad, label: Ciudad, widget: string }
+          - { name: horario_es, label: Horario (español), widget: string }
+          - { name: horario_en, label: Horario (inglés), widget: string }

@@ -1,0 +1,20 @@
+{
+  "es": {
+    "hero_kicker": "Carpintería de exterior en Alicante",
+    "hero_lead": "Diseñamos, fabricamos y montamos pérgolas, porches, cubiertas y estructuras de madera en toda la provincia de Alicante. Madera certificada, equipo propio y presupuesto sin compromiso.",
+    "serv_intro": "Trabajamos la madera de principio a fin: diseño, fabricación y montaje con nuestro propio equipo. Elige el tipo de proyecto y te asesoramos sin compromiso.",
+    "cal_intro": "La diferencia está en lo que no se ve: madera bien seleccionada, uniones precisas, protección adecuada para el clima de Alicante y anclajes calculados para durar.",
+    "gal_intro": "Una selección de pérgolas, porches, cubiertas y estructuras de madera que hemos fabricado y montado para nuestros clientes.",
+    "faq_intro": "Lo que más nos preguntan antes de empezar un proyecto.",
+    "contacto_intro": "Nos desplazamos a toda la provincia para tomar medidas, fabricar y montar tu proyecto."
+  },
+  "en": {
+    "hero_kicker": "Outdoor carpentry in Alicante",
+    "hero_lead": "We design, build and install wooden pergolas, porches, roofs and structures throughout the province of Alicante. Certified timber, our own team and a free, no-obligation quote.",
+    "serv_intro": "We work with wood from start to finish: design, manufacturing and installation by our own team. Choose your type of project and we'll advise you with no obligation.",
+    "cal_intro": "The difference lies in what you don't see: carefully selected timber, precise joints, protection suited to Alicante's climate and anchoring designed to last.",
+    "gal_intro": "A selection of wooden pergolas, porches, roofs and structures we have built and installed for our clients.",
+    "faq_intro": "What clients ask us most before starting a project.",
+    "contacto_intro": "We travel across the whole province to measure, build and install your project."
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-01.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera con cubierta junto a patio",
+      "titulo_en": "Wooden pergola with roof over a patio",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-02.jpg",
+      "categoria": "cubiertas",
+      "titulo_es": "Cubierta de tela asfáltica roja sobre estructura de madera",
+      "titulo_en": "Red asphalt shingle roof on a timber frame",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-03.jpg",
+      "categoria": "jardin",
+      "titulo_es": "Caseta de madera con porche cerrado",
+      "titulo_en": "Wooden cabin with enclosed porch",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-04.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera con tejado de teja",
+      "titulo_en": "Wooden pergola with tiled roof",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-05.jpg",
+      "categoria": "jardin",
+      "titulo_es": "Mesa rústica de madera maciza",
+      "titulo_en": "Rustic solid wood table",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-06.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera para comedor exterior",
+      "titulo_en": "Wooden pergola for outdoor dining",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-07.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Cenador de madera con cubierta de teja roja",
+      "titulo_en": "Wooden gazebo with red tile roof",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-08.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera en terraza con balaustrada",
+      "titulo_en": "Wooden pergola on a balustraded terrace",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-09.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche de madera adosado a vivienda",
+      "titulo_en": "Wooden porch attached to a house",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-10.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera en tono nogal",
+      "titulo_en": "Walnut-tone wooden pergola",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-11.jpg",
+      "categoria": "jardin",
+      "titulo_es": "Caseta de madera con persianas",
+      "titulo_en": "Wooden cabin with shutters",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-12.jpg",
+      "categoria": "cubiertas",
+      "titulo_es": "Cubierta de chapa roja sobre madera",
+      "titulo_en": "Red metal sheet roof on timber",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-13.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche largo con columnas blancas",
+      "titulo_en": "Long porch with white columns",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-14.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera adosada en terraza",
+      "titulo_en": "Wall-mounted wooden pergola on a terrace",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-15.jpg",
+      "categoria": "cubiertas",
+      "titulo_es": "Tejado de teja cerámica",
+      "titulo_en": "Ceramic tile roof",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-16.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera con teja azul",
+      "titulo_en": "Wooden pergola with blue tile roof",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-17.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche de madera junto a fachada",
+      "titulo_en": "Wooden porch along the façade",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-18.jpg",
+      "categoria": "jardin",
+      "titulo_es": "Tarima de madera exterior",
+      "titulo_en": "Outdoor wooden decking",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-19.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola a dos aguas junto a casa de piedra",
+      "titulo_en": "Gable pergola next to a stone house",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-20.jpg",
+      "categoria": "jardin",
+      "titulo_es": "Casa de madera de jardín",
+      "titulo_en": "Wooden garden house",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-21.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera junto a piscina",
+      "titulo_en": "Wooden pergola by the pool",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-22.jpg",
+      "categoria": "cubiertas",
+      "titulo_es": "Tejado cerámico sobre estructura de madera",
+      "titulo_en": "Ceramic roof on a timber structure",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-23.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Cenador de madera en finca",
+      "titulo_en": "Wooden gazebo on a country estate",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-24.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche con tejado de teja árabe",
+      "titulo_en": "Porch with Spanish tile roof",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-25.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera en jardín",
+      "titulo_en": "Wooden pergola in a garden",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-26.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche de madera con vigas vistas",
+      "titulo_en": "Wooden porch with exposed beams",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-27.jpg",
+      "categoria": "jardin",
+      "titulo_es": "Mesas de madera a medida",
+      "titulo_en": "Custom wooden tables",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-28.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera a dos aguas",
+      "titulo_en": "Gable wooden pergola",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-29.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola de madera para terraza",
+      "titulo_en": "Wooden pergola for a terrace",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-30.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche de madera en entrada de vivienda",
+      "titulo_en": "Wooden porch at a house entrance",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-31.jpg",
+      "categoria": "porches",
+      "titulo_es": "Porche de madera en fachada principal",
+      "titulo_en": "Wooden porch on the main façade",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-32.jpg",
+      "categoria": "pergolas",
+      "titulo_es": "Pérgola con lamas de madera",
+      "titulo_en": "Pergola with wooden slats",
+      "localidad": ""
+    },
+    {
+      "imagen": "images-seo/04-galeria/proyecto-pergola-porche-alicante-33.jpg",
+      "categoria": "porches",
+      "titulo_es": "Gran porche de madera para zona de estar",
+      "titulo_en": "Large wooden porch for a lounge area",
+      "localidad": ""
+    }
+  ]
+}
