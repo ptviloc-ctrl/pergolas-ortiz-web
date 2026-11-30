@@ -1,6 +1,6 @@
 # =========================================================
-#  Decap CMS · Pérgolas Ortiz (www.pergolasortiz.es)
-#  Panel: https://www.pergolasortiz.es/admin/
+#  Decap CMS · Pérgolas Ortiz (pergolasortiz.es)
+#  Panel: https://pergolasortiz.es/admin/
 # =========================================================
 
 # ---------- OPCIÓN A: Netlify (Identity + Git Gateway) — la más sencilla ----------
@@ -22,9 +22,9 @@ backend:
 local_backend: true
 
 locale: es
-site_url: https://www.pergolasortiz.es
-display_url: https://www.pergolasortiz.es
-logo_url: https://www.pergolasortiz.es/images-seo/00-logos/logo-pergolas-ortiz.png
+site_url: https://pergolasortiz.es
+display_url: https://pergolasortiz.es
+logo_url: https://pergolasortiz.es/images-seo/00-logos/logo-pergolas-ortiz.png
 
 # Las fotos nuevas que se suban desde el panel se guardan aquí.
 # Súbelas ya optimizadas (1200 px de ancho, JPG) y con nombre SEO, por ejemplo:

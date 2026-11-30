@@ -131,7 +131,7 @@ Esta opción es para quien prefiere Cloudflare. Quien edite necesitará una cuen
 1. **Cloudflare → Workers & Pages → Create → Pages → Connect to Git** y elige el repositorio. Deja **Build command** vacío y pon `/` como **Build output directory**.
 2. **Worker de autenticación:** despliega el proyecto de código abierto `sveltia-cms-auth` (github.com/sveltia/sveltia-cms-auth, compatible con Decap) en tu cuenta de Cloudflare. Su README tiene un botón de despliegue directo. Te dará una URL tipo `https://pergolas-cms-auth.TU-CUENTA.workers.dev`.
 3. **GitHub → Settings → Developer settings → OAuth Apps → New OAuth App:**
-   - Homepage URL: `https://www.pergolasortiz.es`
+   - Homepage URL: `https://pergolasortiz.es`
    - Authorization callback URL: `https://pergolas-cms-auth.TU-CUENTA.workers.dev/callback`
    - Copia el **Client ID** y genera un **Client secret**.
 4. En el Worker, en **Settings → Variables and Secrets**, añade `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` y `ALLOWED_DOMAINS` con el valor `www.pergolasortiz.es`.
@@ -168,8 +168,8 @@ Cada cambio guardado en el panel genera un *commit* en GitHub y el hosting publi
 - `sitemap.xml` con las dos versiones y sus imágenes, y `robots.txt` que bloquea `/admin/`.
 
 **Después de publicar:**
-1. **Google Search Console:** añade la propiedad `https://www.pergolasortiz.es`, envía `sitemap.xml` y pide la indexación de `/` y `/en/`.
-2. **Ficha de Google (Business Profile):** pon `https://www.pergolasortiz.es` como sitio web. El nombre, la dirección, el teléfono y el horario tienen que coincidir exactamente con los de la web.
+1. **Google Search Console:** añade la propiedad `https://pergolasortiz.es`, envía `sitemap.xml` y pide la indexación de `/` y `/en/`.
+2. **Ficha de Google (Business Profile):** pon `https://pergolasortiz.es` como sitio web. El nombre, la dirección, el teléfono y el horario tienen que coincidir exactamente con los de la web.
 3. Valida el marcado en search.google.com/test/rich-results y en validator.schema.org.
 4. Mide el rendimiento con PageSpeed Insights. Las fotos de la galería deberían pesar menos de 250 KB cada una.
 5. Si añades analítica (Google Analytics, píxel de Meta…), tendrás que añadir un banner de consentimiento de cookies y actualizar la política de cookies.
