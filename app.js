@@ -277,3 +277,25 @@
     cargar("faq.json").then(function (d) { pintarFaq(d && d.items); }).catch(function () {});
   }
 })();
+
+/* Carrusel de distribuidores: pausa y reanudación suaves al pasar el ratón */
+(function () {
+  var m = document.querySelector(".marquee"), pista = m && m.querySelector(".marquee__pista");
+  if (!pista || !pista.getAnimations) return;
+  m.classList.add("marquee--js");
+  var raf;
+  function rampa(destino) {
+    var an = pista.getAnimations()[0];
+    if (!an) return;
+    cancelAnimationFrame(raf);
+    var desde = an.playbackRate, t0 = performance.now(), dur = 600;
+    (function paso(ahora) {
+      var k = Math.min(1, (ahora - t0) / dur);
+      k = 1 - Math.pow(1 - k, 3);
+      an.playbackRate = desde + (destino - desde) * k;
+      if (k < 1) raf = requestAnimationFrame(paso);
+    })(t0);
+  }
+  m.addEventListener("mouseenter", function () { rampa(0); });
+  m.addEventListener("mouseleave", function () { rampa(1); });
+})();
